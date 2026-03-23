@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editar Artículo | Camaleon Reserva</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background-color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 20px;
+    }
+    .edit-container {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 700px;
+      padding: 30px 40px;
+    }
+    .title {
+      font-size: 22px;
+      font-weight: bold;
+      color: #333;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .form-group {
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      color: #555;
+      font-size: 14px;
+    }
+    input[type="text"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 15px;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+    input:focus, select:focus, textarea:focus {
+      border-color: #15b5b0;
+    }
+    .image-upload {
+      margin: 30px 0;
+    }
+    .select-images-btn {
+      background-color: #15b5b0;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 20px;
+      font-size: 14px;
+      cursor: pointer;
+      margin-bottom: 20px;
+      transition: background-color 0.3s;
+    }
+    .select-images-btn:hover {
+      background-color: #109e99;
+    }
+    .images-preview {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 10px;
+    }
+    .image-placeholder {
+      width: 120px;
+      height: 100px;
+      background-color: #f0f0f0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      position: relative;
+    }
+    .image-placeholder::after {
+      content: "";
+      display: block;
+      width: 80%;
+      height: 2px;
+      background-color: #ccc;
+      position: absolute;
+      top: 50%;
+      left: 10%;
+      transform: rotate(45deg);
+    }
+    .delete-icon {
+      width: 24px;
+      height: 24px;
+      margin: 5px auto;
+      display: block;
+      cursor: pointer;
+    }
+    .button-submit {
+      background-color: #15b5b0;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 14px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      width: 220px;
+      display: block;
+      margin: 30px auto 0;
+    }
+    .button-submit:hover {
+      background-color: #109e99;
+    }
+  </style>
+</head>
+<body>
+  <div class="edit-container">
+
+    <div class="title">EDITAR ARTÍCULO DEL MOBILIARIO</div>
+
+    <div class="form-group">
+      <label for="nombre">Nombre del Artículo</label>
+      <input type="text" id="nombre" value="silla de comedor anahi">
+    </div>
+
+    <div class="form-group">
+      <label for="precio">Precio del Artículo</label>
+      <input type="text" id="precio" value="20000 /D">
+    </div>
+
+    <div class="form-group">
+      <label for="cantidad">Cantidad del Artículo</label>
+      <input type="text" id="cantidad" value="20 /U">
+    </div>
+
+    <div class="form-group">
+      <label for="descripcion">Descripción del Artículo</label>
+      <textarea id="descripcion">son sillas muy delicadas</textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="estado">Estado del Artículo</label>
+      <select id="estado">
+        <option selected>Mantenimiento</option>
+        <option>Disponible</option>
+        <option>Reservado</option>
+      </select>
+    </div>
+
+    <!-- Subir imágenes -->
+    <div class="image-upload">
+      <button class="select-images-btn">Seleccionar imágenes</button>
+
+      <div class="images-preview">
+        <div class="image-placeholder">
+          <img src="https://cdn-icons-png.flaticon.com/512/1214/1214428.png" alt="Eliminar" class="delete-icon">
+        </div>
+        <div class="image-placeholder">
+          <img src="https://cdn-icons-png.flaticon.com/512/1214/1214428.png" alt="Eliminar" class="delete-icon">
+        </div>
+        <div class="image-placeholder">
+          <img src="https://cdn-icons-png.flaticon.com/512/1214/1214428.png" alt="Eliminar" class="delete-icon">
+        </div>
+      </div>
+    </div>
+
+    <!-- Botón Final -->
+    <button class="button-submit">Actualizar Producto</button>
+
+  </div>
+</body>
+</html>

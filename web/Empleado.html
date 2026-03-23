@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vista Empleado | Camaleon Reserva</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 20px;
+    }
+
+    .employee-container {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 600px;
+      padding: 30px 40px;
+      text-align: center;
+      position: relative;
+    }
+
+    .top-bar {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+    }
+
+    .top-bar img {
+      width: 24px;
+      height: 24px;
+    }
+
+    .profile-image {
+      width: 200px;
+      height: 150px;
+      margin: 80px auto 20px;
+      background-color: #f0f0f0;
+      border: 2px solid #15b5b0;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profile-image img {
+      width: 80%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .employee-name {
+      font-size: 22px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 40px;
+    }
+
+    .button-group {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .button-group button {
+      background-color: #15b5b0;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 14px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      width: 180px;
+      transition: background-color 0.3s;
+    }
+
+    .button-group button:hover {
+      background-color: #109e99;
+    }
+  </style>
+</head>
+<body>
+  <div class="employee-container">
+
+    <!-- Icono superior -->
+    <div class="top-bar">
+      <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="Correo">
+    </div>
+
+    <!-- Imagen de perfil -->
+    <div class="profile-image">
+      <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" alt="Empleado">
+    </div>
+
+    <!-- Nombre Empleado -->
+    <div class="employee-name">Empleado</div>
+
+    <!-- Botones -->
+    <div class="button-group">
+                <button type="button" class="button" onclick="window.location.href='Agregarcliente.html';">Reserva para Cliente</button>
+                <button type="button" class="button" onclick="window.location.href='formulariomobiliario';">Mobiliario</button>
+                <button type="button" class="button" onclick="window.location.href='Recibirmobiliario.html';">Recibir Mobiliario</button>
+
+    </div>
+
+  </div>
+</body>
+</html>

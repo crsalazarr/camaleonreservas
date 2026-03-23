@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión | Camaleon Reserva</title>
+    
+    <!-- CDNs para diseño moderno -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <!-- Estilos personalizados -->
+    <style>
+        :root {
+            --primary: #15b5b0;
+            --primary-hover: #129a96;
+            --primary-light: #e0f7f6;
+            --secondary: #6c757d;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --border-radius: 12px;
+            --box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, rgba(21,181,176,0.1) 0%, rgba(16,158,153,0.1) 100%), url('https://images.unsplash.com/photo-1556740738-b6a63e27c4df') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .login-container {
+            background: rgba(255, 255, 255, 0.96);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            width: 100%;
+            max-width: 480px;
+            padding: 2.5rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .login-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary) 0%, var(--primary-hover) 100%);
+        }
+        .logo-container {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+            display: inline-block;
+            width: 100%;
+        }
+        .logo-circle {
+            width: 120px;
+            height: 120px;
+            background-color: #15b5b0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1rem auto;
+            box-shadow: 0 4px 15px rgba(21, 181, 176, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .logo-circle:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(21, 181, 176, 0.4);
+        }
+        .logo {
+            height: 80px;
+            width: auto;
+            filter: brightness(0) invert(1);
+        }
+        .login-title {
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+        .login-subtitle {
+            color: var(--secondary);
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .form-label {
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #495057;
+        }
+        .form-control {
+            border-radius: 8px;
+            padding: 0.75rem 1rem;
+            border: 1px solid #e0e0e0;
+            margin-bottom: 1.25rem;
+        }
+        .form-control:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 0.25rem rgba(21, 181, 176, 0.25);
+        }
+        .btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            font-weight: 500;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+            border-color: var(--primary-hover);
+            transform: translateY(-2px);
+        }
+        .btn-outline-primary {
+            color: var(--primary);
+            border-color: var(--primary);
+            font-weight: 500;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+        .btn-outline-primary:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-2px);
+        }
+        .form-check-input:checked {
+            background-color: var(--primary);
+            border-color: var(--primary);
+        }
+        .form-check-label {
+            color: var(--secondary);
+            font-size: 0.875rem;
+        }
+        .login-footer {
+            text-align: center;
+            margin-top: 1.5rem;
+            color: var(--secondary);
+            font-size: 0.875rem;
+        }
+        .login-footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .login-footer a:hover {
+            text-decoration: underline;
+        }
+        .alert {
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container animate__animated animate__fadeIn">
+        <div class="logo-container">
+            <div class="logo-circle">
+                <img src="https://res.cloudinary.com/dcrodhq5j/image/upload/v1744199194/opqpgnxi48r6rk1n6jof.png" alt="Camaleon Reserva" class="logo">
+            </div>
+        </div>
+        <h2 class="login-title">Iniciar Sesión</h2>
+        <p class="login-subtitle">Ingresa tus credenciales para acceder al sistema</p>
+        
+        <form action="login" method="post">
+            <div class="mb-3">
+                <label for="email" class="form-label">Correo Electrónico</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="tu@correo.com" required>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Contraseña</label>
+                <input type="password" class="form-control" id="password" name="password" placeholder="••••••••" required>
+            </div>
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="remember" name="remember">
+                <label class="form-check-label" for="remember">Recordar mi sesión</label>
+            </div>
+            <div class="d-grid gap-2 mb-3">
+                <button type="submit" class="btn btn-primary">
+                    <i class="bi bi-box-arrow-in-right me-2"></i>Iniciar Sesión
+                </button>
+            </div>
+            <div class="d-grid gap-2">
+                <a href="http://localhost:8080/camaleonreservas/Registro.html" class="btn btn-outline-primary">
+                    <i class="bi bi-person-plus-fill me-2"></i>Crear Cuenta
+                </a>
+            </div>
+        </form>
+        <div class="login-footer">
+            <a href="http://localhost:8080/camaleonreservas/RecuperarContrase%C3%B1a.html">¿Olvidaste tu contraseña?</a>
+        </div>
+    </div>
+    
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Animación para los inputs al cargar
+        document.addEventListener('DOMContentLoaded', function() {
+            const inputs = document.querySelectorAll('.form-control');
+            inputs.forEach((input, index) => {
+                setTimeout(() => {
+                    input.classList.add('animate__animated', 'animate__fadeInUp');
+                    input.style.setProperty('--animate-duration', '0.5s');
+                    input.style.setProperty('--animate-delay', `${index * 0.1}s`);
+                }, 100);
+            });
+        });
+    </script>
+</body>
+</html>

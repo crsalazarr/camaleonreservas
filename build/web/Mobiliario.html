@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobiliario | Camaleon Reserva</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 20px;
+    }
+
+    .mobiliario-container {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 1100px;
+      padding: 30px 40px;
+    }
+
+    .title {
+      font-size: 24px;
+      font-weight: bold;
+      color: #333;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .search-bar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 30px;
+      gap: 10px;
+    }
+
+    .search-bar input {
+      width: 300px;
+      padding: 12px 15px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 15px;
+    }
+
+    .search-bar button {
+      background-color: #15b5b0;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .search-bar img {
+      width: 20px;
+      height: 20px;
+    }
+
+    .items-list {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+
+    .item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: #f0f0f0;
+      padding: 15px 20px;
+      border-radius: 10px;
+    }
+
+    .item-info {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .item-img {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+    }
+
+    .item-details {
+      font-size: 14px;
+      color: #333;
+    }
+
+    .button-group {
+      display: flex;
+      gap: 10px;
+    }
+
+    .button-group button {
+      background-color: #15b5b0;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 10px 20px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      min-width: 100px;
+    }
+
+    .button-group button:hover {
+      background-color: #109e99;
+    }
+
+    .add-button {
+      display: block;
+      margin: 0 auto;
+      background-color: #15b5b0;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 14px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      width: 220px;
+    }
+
+    .add-button:hover {
+      background-color: #109e99;
+    }
+  </style>
+</head>
+<body>
+  <div class="mobiliario-container">
+
+    <!-- Título -->
+    <div class="title">MOBILIARIO</div>
+
+    <!-- Search -->
+    <div class="search-bar">
+      <input type="text" placeholder="Search">
+      <button><img src="https://cdn-icons-png.flaticon.com/512/622/622669.png" alt="Buscar"></button>
+    </div>
+
+    <!-- Items -->
+    <div class="items-list">
+
+      <!-- Artículo 1 -->
+      <div class="item">
+        <div class="item-info">
+          <img src="https://cdn-icons-png.flaticon.com/512/1946/1946488.png" alt="Silla comedor" class="item-img">
+          <div class="item-details">
+            <strong>silla de comedor anahi</strong><br>
+            precio: 20.000/D<br>
+            estado: Disponible<br>
+            Disponible: 20/U<br>
+            Descripción: Son sillas muy delicadas<br>
+            Categoría: sillas
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button>Editar</button>
+          <button>Eliminar</button>
+        </div>
+      </div>
+
+      <!-- Artículo 2 -->
+      <div class="item">
+        <div class="item-info">
+          <img src="https://cdn-icons-png.flaticon.com/512/1375/1375199.png" alt="Silla blanca" class="item-img">
+          <div class="item-details">
+            <strong>silla blanca Rimax</strong><br>
+            precio: 1200/D<br>
+            estado: Reservado<br>
+            Disponible: 0/U<br>
+            Descripción: Son sillas que se ensucian fácil<br>
+            Categoría: sillas
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button>Editar</button>
+          <button>Eliminar</button>
+        </div>
+      </div>
+
+      <!-- Artículo 3 -->
+      <div class="item">
+        <div class="item-info">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Antique_chair.png" alt="Silla 15 años" class="item-img">
+          <div class="item-details">
+            <strong>silla de 15 años</strong><br>
+            precio: 70000/D<br>
+            estado: Mantenimiento<br>
+            Disponible: 0/U<br>
+            Descripción: Son sillas que se ensucian fácil<br>
+            Categoría: sillas
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button>Editar</button>
+          <button>Eliminar</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Agregar Artículo -->
+    <button class="add-button">Agregar Artículo</button>
+
+  </div>
+</body>
+</html>

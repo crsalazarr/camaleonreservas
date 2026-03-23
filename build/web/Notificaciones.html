@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notificaciones | Camaleon Reserva</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .notifications-container {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 700px;
+      padding: 30px 40px;
+    }
+
+    .title {
+      font-size: 22px;
+      font-weight: bold;
+      color: #333;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .notification {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 15px 0;
+      border-bottom: 1px solid #ccc;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .notification:last-child {
+      border-bottom: none;
+    }
+
+    .notification-left {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .type {
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .type.green {
+      color: #4CAF50;
+    }
+
+    .type.red {
+      color: #F44336;
+    }
+
+    .message {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .message a {
+      color: #15b5b0;
+      text-decoration: none;
+      margin-left: 5px;
+    }
+
+    .message a:hover {
+      text-decoration: underline;
+    }
+
+    .time {
+      font-size: 12px;
+      color: #777;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="notifications-container">
+
+    <!-- Título -->
+    <div class="title">NOTIFICACIONES</div>
+
+    <!-- Notificación 1 -->
+    <div class="notification">
+      <div class="notification-left">
+        <div class="type green">✅ RESERVA</div>
+        <div class="message">
+          #RES-2025-XX confirmada para el 20/Jun.
+          <a href="#">[Revisa tu contrato]</a>
+          <a href="#">[Descargar]</a>
+        </div>
+      </div>
+      <div class="time">Hace 1 hora</div>
+    </div>
+
+    <!-- Notificación 2 -->
+    <div class="notification">
+      <div class="notification-left">
+        <div class="type red">🔔 RECORDATORIO</div>
+        <div class="message">
+          Pago pendiente para #RES-2025-YY (vencimiento: 15/Jun).
+          <a href="#">[Pagar Ahora]</a>
+        </div>
+      </div>
+      <div class="time">Hace 15 minutos</div>
+    </div>
+
+  </div>
+</body>
+</html>
